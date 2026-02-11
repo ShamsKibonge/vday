@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/vday/static/css/main.e3883710.css",
+    "main.js": "/vday/static/js/main.b98b4b68.js",
+    "static/js/453.a8623e9e.chunk.js": "/vday/static/js/453.a8623e9e.chunk.js",
+    "static/media/please.gif": "/vday/static/media/please.c0396c7eda36ace54bb5.gif",
+    "static/media/youpi.gif": "/vday/static/media/youpi.cc579c4db72a8e6cddf1.gif",
+    "index.html": "/vday/index.html",
+    "main.e3883710.css.map": "/vday/static/css/main.e3883710.css.map",
+    "main.b98b4b68.js.map": "/vday/static/js/main.b98b4b68.js.map",
+    "453.a8623e9e.chunk.js.map": "/vday/static/js/453.a8623e9e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e3883710.css",
+    "static/js/main.b98b4b68.js"
+  ]
+}
